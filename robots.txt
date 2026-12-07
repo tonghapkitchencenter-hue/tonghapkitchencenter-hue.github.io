@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://tonghapkitchencenter-hue.github.io/sitemap.xml
 Sitemap: https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/sitemap.xml
