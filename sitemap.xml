@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://tonghapkitchencenter-hue.github.io/</loc>
+  </url>
+  <url>
     <loc>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/</loc>
   </url>
   <url>
@@ -77,5 +80,17 @@
   </url>
   <url>
     <loc>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/ulsan1.html</loc>
+  </url>
+  <url>
+    <loc>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan1.html</loc>
+  </url>
+  <url>
+    <loc>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/changwon1.html</loc>
+  </url>
+  <url>
+    <loc>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimhae1.html</loc>
+  </url>
+  <url>
+    <loc>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/yangsan1.html</loc>
   </url>
 </urlset>
