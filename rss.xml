@@ -1,76 +1,879 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>통합중고주방센터</title>
-    <link>https://tonghapkitchencenter-hue.github.io/</link>
-    <description>식당폐업 중고주방기기 주방기구 업소용 주방용품 매입 및 일괄정리 전문센터 공식 안내</description>
-    <language>ko-KR</language>
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
-    <atom:link href="https://tonghapkitchencenter-hue.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+<channel>
 
-    <item>
-      <title>통합중고주방센터</title>
-      <link>https://tonghapkitchencenter-hue.github.io/</link>
-      <guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/</guid>
+<title>통합중고주방센터</title>
 
-      <description><![CDATA[
+<link>https://tonghapkitchencenter-hue.github.io/</link>
 
-        <p>안녕하세요. 통합중고주방센터입니다.</p>
+<description>통합중고주방센터 공식 RSS. 식당폐업 식당정리 식당철거 상담 및 5년 이내 중고주방기기 주방기구 업소용 주방용품 매입 전문센터. 대구 경북 부산 울산 경남 대전 18개 지역 전문 서비스 안내.</description>
 
-        <p>통합중고주방센터는 일반음식점, 한식당, 중식당, 고깃집, 분식점, 프랜차이즈 음식점의 중고주방기기 및 주방기구 매입과 일괄정리 상담을 안내하는 전문센터입니다.</p>
+<language>ko-KR</language>
 
-        <h2>업소용 중고주방기기 매입</h2>
+<atom:link href="https://tonghapkitchencenter-hue.github.io/rss.xml"
+rel="self"
+type="application/rss+xml"/>
 
-        <p>업소용 냉장고, 냉동고, 테이블냉장고, 반찬냉장고, 식기세척기, 제빙기 등 음식점 운영에 필요한 주방기기의 매입 가능 여부를 확인합니다.</p>
+<item>
 
-        <h2>업소용 조리기기 매입</h2>
+<title>통합중고주방센터</title>
 
-        <p>가스레인지, 낮은렌지, 튀김기, 오븐, 면렌지, 육수냉장고 등 업소용 조리기기의 제조연도와 작동 상태를 확인하여 상담합니다.</p>
+<link>https://tonghapkitchencenter-hue.github.io/</link>
 
-        <h2>중고주방기구 및 주방용품</h2>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/</guid>
 
-        <p>스테인리스 작업대, 싱크대, 선반, 배식대, 조리도구 및 각종 업소용 주방기구의 매입 가능 품목을 확인합니다.</p>
+<category>공식 기업 홈페이지</category>
 
-        <h2>음식점 홀 비품 및 집기 정리</h2>
+<description>통합중고주방센터 공식 기업 홈페이지. 식당폐업 중고주방기기 주방기구 매입 기준과 전문 사업분야, 기업 운영 철학, 지역별 서비스 및 무료 사진견적 안내.</description>
 
-        <p>식당 테이블, 의자 및 홀에서 사용하던 비품은 제품 상태와 현장 조건에 따라 정리 가능 여부를 상담합니다.</p>
+<content:encoded><![CDATA[
 
-        <h2>중고주방기기 매입 기준</h2>
+<h1>통합중고주방센터</h1>
 
-        <p>주방기기와 주방기구는 현재 연도 기준 5년 이내 제품을 매입 대상으로 합니다. 구입 시기와 제조연도, 작동 상태 및 관리 상태에 따라 실제 매입 가능 여부와 견적이 달라집니다.</p>
+<img src="https://tonghapkitchencenter-hue.github.io/file_00000000599082099beb5a4945e8ea27.png" alt="통합중고주방센터 업소용 주방기기 전시장 참고 이미지">
 
-        <h2>식당폐업 및 주방장비 일괄정리</h2>
+<p>AI로 제작한 전시장 참고 이미지입니다.</p>
 
-        <p>음식점 영업 종료일과 임대차 계약 종료일을 고려하여 중고주방기기 매입 품목을 확인하고 장비 반출 및 정리 일정을 협의합니다.</p>
+<p>안녕하세요. 통합중고주방센터입니다.</p>
 
-        <h2>무료견적 및 매입 진행절차</h2>
+<p>음식점의 주방에는 사업을 시작하면서 준비했던 장비부터 영업 규모가 커지면서 새롭게 들여놓은 설비까지 사업자의 시간과 투자가 함께 담겨 있습니다.</p>
 
-        <p>1. 주방기기 구입년도 확인</p>
-        <p>2. 매장 위치 및 제품 사진 준비</p>
-        <p>3. 품목별 작동 상태 확인</p>
-        <p>4. 매입 가능 품목 및 견적 상담</p>
-        <p>5. 방문 일정 및 장비 반출 협의</p>
-        <p>6. 협의된 조건에 따른 장비 정리</p>
+<p>통합중고주방센터는 음식점 영업 종료와 매장 이전 및 주방설비 교체 과정에서 중고주방기기 매입과 장비 정리에 필요한 전문 상담을 안내합니다.</p>
 
-        <h2>지역별 전문 상담 안내</h2>
+<h2>통합중고주방센터 기업 운영 철학</h2>
 
-        <p>대구 경산 현풍 구미 김천 안동 포항 경주 부산 울산 창원 김해 양산 진주 사천 거제 통영 대전 지역의 식당폐업 및 중고주방기기 매입 상담을 안내합니다.</p>
+<p>매입 기준에 해당하는 주방장비의 가치를 먼저 확인하고 고객이 이해할 수 있는 거래 조건과 견적을 안내하는 것을 중요하게 생각합니다.</p>
 
-        <h2>식당철거 및 폐업지원금 안내</h2>
+<p>마지막 영업일과 임대차 계약 종료일, 상가 인도 예정일을 고려하여 장비 매입 및 반출 일정을 협의합니다.</p>
 
-        <p>중고주방기기 매입과 음식점 철거 및 원상복구는 별개의 절차입니다. 소상공인 희망리턴패키지 점포철거비 지원사업은 해당 연도의 공식 공고와 신청 자격을 확인하시기 바랍니다.</p>
+<h2>중고주방기기 전문 사업분야</h2>
 
-        <h2>통합중고주방센터 고객상담</h2>
+<ul>
+<li>식당폐업 및 음식점 정리 상담</li>
+<li>업소용 중고주방기기 매입</li>
+<li>중고주방기구 및 주방용품 매입</li>
+<li>주방설비 일괄정리 상담</li>
+<li>매장 이전 및 주방장비 교체 상담</li>
+<li>무료 사진견적 및 지역별 방문견적</li>
+</ul>
 
-        <p>대표전화 : 010-8877-5951</p>
-        <p>카카오톡 ID : pg3040</p>
+<h2>업소용 냉장 및 냉동설비</h2>
 
-        <p><a href="https://tonghapkitchencenter-hue.github.io/">통합중고주방센터 공식 홈페이지</a></p>
+<p>25박스냉장고, 30박스냉장고, 45박스냉장고, 업소용 냉동고, 테이블냉장고, 반찬바트냉장고 및 육수냉장고의 매입 가능 여부를 확인합니다.</p>
 
-        <p>통합중고주방센터 EVER KOREA</p>
+<h2>업소용 조리기기 및 세척설비</h2>
 
-      ]]></description>
+<p>업소용 식기세척기, 가스레인지, 낮은렌지, 가스그리들, 튀김기, 오븐, 면렌지 및 제빙기 등의 제조연도와 작동 상태를 확인합니다.</p>
 
-    </item>
-  </channel>
+<h2>중고주방기구 및 주방용품</h2>
+
+<p>스테인리스 작업대, 주방다이, 싱크대, 선반, 배식대 및 업소용 조리도구의 사용 기간과 관리 상태를 확인하여 매입 가능 여부를 상담합니다.</p>
+
+<h2>중고주방기기 매입 기준</h2>
+
+<p>통합중고주방센터는 현재 연도 기준 5년 이내의 주방기기와 주방기구만 매입 대상으로 합니다.</p>
+
+<p>구입년도와 제조연도, 제조사, 모델명, 정상 작동 여부 및 관리 상태에 따라 실제 매입 가능 여부와 견적이 달라집니다.</p>
+
+<p>매입 기준인 5년에 가까워진 제품은 중고 유통 수요와 제품 상태에 따라 매입금액에 차이가 발생하거나 매입이 어려울 수 있습니다.</p>
+
+<p>5년을 초과한 주방기기와 주방기구는 매입 대상에서 제외됩니다.</p>
+
+<h2>지역별 전문 서비스 안내</h2>
+
+<p>대구 경산 현풍 구미 김천 안동 포항 경주 부산 울산 창원 김해 양산 진주 사천 거제 통영 대전 지역의 식당폐업 및 중고주방기기 매입 상담을 안내합니다.</p>
+
+<h2>무료 사진견적 상담</h2>
+
+<p>매장 소재지와 주방 전체 사진, 개별 장비 사진, 구입년도 및 제조연도, 정상 작동 여부를 준비해 주시면 사전 매입 상담에 도움이 됩니다.</p>
+
+<p><a href="https://tonghap-used-center.github.io/tonghap-center/">통합중고센터 무료견적보기</a></p>
+
+<h2>통합중고주방센터 공식 홈페이지</h2>
+
+<p><a href="https://tonghapkitchencenter-hue.github.io/">통합중고주방센터 공식 기업 홈페이지</a></p>
+
+<p><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/">식당폐업 중고주방기기 매입 전문 서비스 홈페이지</a></p>
+
+<h2>고객상담 안내</h2>
+
+<p>통합중고주방센터</p>
+<p>EVER KOREA</p>
+<p>사업자등록번호 : 403-46-00681</p>
+<p>대표전화 : 010-8877-5951</p>
+<p>카카오톡 ID : pg3040</p>
+<p>이메일 : kimsuyoung0118@naver.com</p>
+
+]]></content:encoded>
+
+</item>
+<item>
+
+<title>통합중고주방센터 식당폐업 중고주방기기 매입 전문센터</title>
+
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/</link>
+
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/</guid>
+
+<category>식당폐업</category>
+<category>중고주방기기 매입</category>
+<category>주방기구 매입</category>
+<category>식당정리</category>
+
+<description>식당폐업 및 음식점 정리를 준비하는 사장님들을 위한 5년 이내 중고주방기기와 주방기구 매입 기준, 품목별 전문정보, 무료 사진견적 및 지역별 서비스 안내.</description>
+
+<content:encoded><![CDATA[
+
+<h1>통합중고주방센터 식당폐업 중고주방기기 매입 전문센터</h1>
+
+<img src="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/file_00000000800c82098522f6e0c3b1bcdc.png" alt="업소용 냉장고 식기세척기 튀김기 및 스테인리스 주방설비 전시장 참고 이미지">
+
+<p>AI 제작 업소용 주방기기 전시장 참고 이미지입니다.</p>
+
+<p>안녕하세요. 음식점을 운영하시는 사장님들의 소중한 주방장비 매입과 매장정리에 도움을 드리는 통합중고주방센터입니다.</p>
+
+<p>오랜 시간 운영해 온 음식점을 정리하는 과정에서는 사용하던 주방장비의 중고 가치부터 임대차 계약 종료와 상가 원상복구까지 여러 가지 사항을 함께 고려해야 합니다.</p>
+
+<p>영업을 마무리하기 전에 매입 기준에 해당하는 주방기기와 주방기구의 상태를 확인하고 장비 반출 일정을 준비하는 것이 중요합니다.</p>
+
+<h2>음식점 사장님을 위한 전문 매입 서비스</h2>
+
+<ul>
+<li>중고주방기기 무료 사진견적</li>
+<li>지역별 방문견적 상담</li>
+<li>업소용 냉장 및 냉동설비 매입</li>
+<li>업소용 조리기기 및 세척설비 매입</li>
+<li>중고주방기구 및 주방용품 매입</li>
+<li>음식점 주방설비 일괄정리 상담</li>
+</ul>
+
+<h2>업소용 중고주방기기 주요 매입품목</h2>
+
+<h3>업소용 냉장고</h3>
+
+<p>25박스, 30박스, 45박스 냉장고 및 냉장 냉동 겸용 제품의 제조연도와 냉각 성능을 확인합니다.</p>
+
+<h3>업소용 냉동고</h3>
+
+<p>냉동 전용 제품과 급냉동고의 온도 유지 상태, 내부 부식 및 압축기 작동 여부를 확인합니다.</p>
+
+<h3>테이블냉장고 및 반찬바트냉장고</h3>
+
+<p>제품의 규격과 냉각 기능, 내부 관리 상태 및 제조사와 모델명을 확인합니다.</p>
+
+<h3>업소용 식기세척기</h3>
+
+<p>세척 기능과 히터, 급수 및 배수 상태를 확인하여 매입 가능 여부를 상담합니다.</p>
+
+<h3>업소용 튀김기 및 조리기기</h3>
+
+<p>가스식 튀김기, 전기식 튀김기, 가스레인지, 낮은렌지, 가스그리들, 오븐 및 면렌지의 제품 상태를 확인합니다.</p>
+
+<h3>육수냉장고 및 업소용 제빙기</h3>
+
+<p>냉각 성능과 제빙 기능, 제품 용량 및 정상 작동 여부를 확인합니다.</p>
+
+<h3>스테인리스 주방설비</h3>
+
+<p>주방다이, 작업대, 싱크대, 선반 및 배식대의 규격과 부식 및 변형 상태를 확인합니다.</p>
+
+<h3>중고주방기구 및 주방용품</h3>
+
+<p>업소용 조리도구와 각종 주방기구 및 주방용품의 사용 기간, 수량과 관리 상태를 확인합니다.</p>
+
+<h2>음식점 업종별 주방장비 정리</h2>
+
+<p>한식당, 중식당, 고깃집, 분식점, 돈가스 전문점, 면요리 전문점, 프랜차이즈 음식점 및 소규모 개인 음식점의 주방장비 구성에 맞춰 매입 상담을 안내합니다.</p>
+
+<h2>중고주방기기 및 주방기구 매입 기준</h2>
+
+<p>통합중고주방센터는 현재 연도 기준 5년 이내의 주방기기와 주방기구만 매입 대상으로 합니다.</p>
+
+<p>매입 기준에 가까워진 제품은 제조사, 모델명, 작동 상태, 관리 상태 및 중고 유통 수요에 따라 매입금액에 차이가 발생하거나 매입이 어려울 수 있습니다.</p>
+
+<p>5년을 초과한 주방기기와 주방기구는 매입 대상에서 제외됩니다.</p>
+
+<h2>무료 사진견적 준비사항</h2>
+
+<ol>
+<li>매장 소재 지역과 음식점 업종 확인</li>
+<li>주방 전체 사진 및 개별 제품 사진 준비</li>
+<li>구입년도와 제조연도 확인</li>
+<li>제조사 및 모델명 확인</li>
+<li>정상 작동 여부 및 제품 상태 확인</li>
+<li>건물 층수와 장비 반출 환경 확인</li>
+<li>영업 종료일 및 희망 정리 일정 확인</li>
+</ol>
+
+<h2>중고주방기기 매입 진행절차</h2>
+
+<ol>
+<li>고객상담 및 매장 소재 지역 확인</li>
+<li>주방 전체 및 개별 장비 사진 확인</li>
+<li>5년 이내 중고매입 가능 품목 검토</li>
+<li>현장 방문 일정 및 견적 협의</li>
+<li>협의된 주방장비 매입 및 반출</li>
+<li>남은 주방시설 정리 범위 확인</li>
+</ol>
+
+<h2>식당철거 및 원상복구 확인사항</h2>
+
+<p>중고주방기기 매입금액과 음식점 철거 및 원상복구 비용은 서로 다른 항목입니다.</p>
+
+<p>건물에 고정된 후드와 덕트, 가스배관, 전기배선 및 급배수 시설은 일반적인 이동식 주방기기와 구분하여 확인해야 합니다.</p>
+
+<p>전기와 가스 등 안전 관련 분리 작업은 해당 분야의 전문업체를 통해 진행하시기 바랍니다.</p>
+
+<h2>소상공인 희망리턴패키지 안내</h2>
+
+<p>폐업을 준비하는 소상공인은 사업정리 컨설팅과 점포철거비 지원 등 해당 연도의 공식 사업공고를 확인하시기 바랍니다.</p>
+
+<p>통합중고주방센터는 정부 지원사업의 심사기관이 아니며 지원 대상과 지원금액 및 신청 승인 여부는 담당 기관을 통해 확인해야 합니다.</p>
+
+<p><a href="https://www.sbiz.or.kr/nhrp/main.do">희망리턴패키지 공식 홈페이지</a></p>
+
+<p><a href="https://www.sbiz24.kr/">소상공인24 공식 홈페이지</a></p>
+
+<h2>지역별 전문 서비스 안내</h2>
+
+<p>대구 경산 현풍 구미 김천 안동 포항 경주 부산 울산 창원 김해 양산 진주 사천 거제 통영 대전 지역의 식당폐업, 식당정리 및 중고주방기기 매입 전문정보를 안내합니다.</p>
+
+<h2>통합중고주방센터 무료견적</h2>
+
+<p><a href="https://tonghap-used-center.github.io/tonghap-center/">중고주방기기 무료견적보기</a></p>
+
+<p><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/">통합중고주방센터 전문 서비스 홈페이지</a></p>
+
+<p><a href="https://tonghapkitchencenter-hue.github.io/">통합중고주방센터 공식 기업 홈페이지</a></p>
+
+<h2>통합중고주방센터 공식 SNS</h2>
+
+<p><a href="https://m.blog.naver.com/kimsuyoung0118">네이버 블로그</a></p>
+
+<p><a href="https://naver.me/GtYTKGOO">네이버 클립</a></p>
+
+<p><a href="https://www.instagram.com/technician_kim_pro_82/">인스타그램</a></p>
+
+<p><a href="https://www.youtube.com/channel/UCo3Bu9YAJvMjAS2i_94Z3fQ">유튜브</a></p>
+
+<h2>고객상담 안내</h2>
+
+<p>통합중고주방센터</p>
+<p>EVER KOREA</p>
+<p>사업자등록번호 : 403-46-00681</p>
+<p>대표전화 : 010-8877-5951</p>
+<p>카카오톡 ID : pg3040</p>
+<p>이메일 : kimsuyoung0118@naver.com</p>
+
+]]></content:encoded>
+
+</item>
+<item>
+<title>대구식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daegu2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daegu2.html</guid>
+<category>대구</category>
+<description><![CDATA[
+<p>대구 지역 음식점 영업 종료 및 매장정리에 따른 업소용 냉장고, 식기세척기, 조리기기 및 중고주방기기 매입 상담 안내입니다.</p>
+<p>주방장비 매입과 식당철거 범위를 구분하고 매장 인도 일정에 맞춰 장비 반출 조건을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>경산식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongsan2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongsan2.html</guid>
+<category>경산</category>
+<description><![CDATA[
+<p>경산 지역 음식점 정리를 준비하는 사장님들을 위한 업소용 냉장고와 조리장비 및 주방기구 매입 안내입니다.</p>
+<p>구입년도와 제조연도, 장비 상태 및 희망 정리 일정을 확인하여 매입 가능 여부를 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>현풍식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/hyeonpung2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/hyeonpung2.html</guid>
+<category>현풍</category>
+<description><![CDATA[
+<p>현풍 지역 음식점 주방설비 정리와 테이블냉장고, 반찬바트냉장고 및 업소용 조리기기 매입 상담 안내입니다.</p>
+<p>매장 소재지와 제품 사진을 통해 사전 매입 가능 품목을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>구미식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gumi2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gumi2.html</guid>
+<category>구미</category>
+<description><![CDATA[
+<p>구미 지역 음식점 영업 종료와 매장 이전에 따른 업소용 주방장비 일괄매입 상담 안내입니다.</p>
+<p>냉장설비와 세척설비, 조리기기 및 주방기구의 구성과 반출 환경을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>김천식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimcheon2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimcheon2.html</guid>
+<category>김천</category>
+<description><![CDATA[
+<p>김천 지역 음식점에서 사용하던 업소용 냉장고와 냉동고, 주방설비 및 조리장비 매입 상담 안내입니다.</p>
+<p>제품의 제조연도와 냉각 성능 및 관리 상태를 확인하여 중고매입 가능 여부를 검토합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>안동식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/andong2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/andong2.html</guid>
+<category>안동</category>
+<description><![CDATA[
+<p>안동 지역 음식점 영업 종료에 따른 업소용 조리기기 및 중고주방기구 정리 상담 안내입니다.</p>
+<p>이동 가능한 주방장비와 건물에 고정된 시설을 구분하여 정리 범위를 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>포항식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/pohang2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/pohang2.html</guid>
+<category>포항</category>
+<description><![CDATA[
+<p>포항 지역 음식점의 업소용 냉장고, 식기세척기, 냉동설비 및 중고주방기기 매입 상담 안내입니다.</p>
+<p>제조사와 모델명, 정상 작동 여부 및 제품 관리 상태를 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>경주식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongju2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongju2.html</guid>
+<category>경주</category>
+<description><![CDATA[
+<p>경주 지역 음식점 정리에 필요한 업소용 조리장비와 스테인리스 작업대, 싱크대 및 주방기구 매입 안내입니다.</p>
+<p>영업 종료 일정과 주방장비 구성에 맞춰 매입 및 반출 조건을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>부산식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan2.html</guid>
+<category>부산</category>
+<description><![CDATA[
+<p>부산 지역 음식점 영업 종료 및 매장정리에 따른 대형 업소용 냉장고와 냉동설비, 조리기기 및 중고주방기구 매입 안내입니다.</p>
+<p>장비 수량과 매장 층수, 출입구 및 차량 진입 환경을 확인하여 반출 조건을 협의합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>울산식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/ulsan2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/ulsan2.html</guid>
+<category>울산</category>
+<description><![CDATA[
+<p>울산 지역 음식점에서 사용하던 업소용 식기세척기, 튀김기, 테이블냉장고 및 중고주방기기 매입 상담 안내입니다.</p>
+<p>현재 연도 기준 5년 이내 매입 대상 제품의 제조연도와 작동 상태를 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>창원식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/changwon2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/changwon2.html</guid>
+<category>창원</category>
+<description><![CDATA[
+<p>창원 지역 음식점 영업 종료와 주방설비 교체에 따른 냉장 및 냉동장비, 업소용 조리기기 매입 안내입니다.</p>
+<p>장비별 상태와 매장 인도 예정일을 고려하여 매입 및 정리 일정을 협의합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>김해식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimhae2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimhae2.html</guid>
+<category>김해</category>
+<description><![CDATA[
+<p>김해 지역 음식점에서 사용하던 반찬바트냉장고와 업소용 냉장고, 주방설비 및 조리장비 매입 상담 안내입니다.</p>
+<p>개별 제품 사진과 제조사 명판을 통해 사전 매입 가능 여부를 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>양산식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/yangsan2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/yangsan2.html</guid>
+<category>양산</category>
+<description><![CDATA[
+<p>양산 지역 음식점 정리와 업소용 주방기기 및 주방기구 일괄매입 상담 안내입니다.</p>
+<p>임대차 계약 종료일과 상가 인도 일정에 맞춰 매입 가능 품목 및 장비 반출 조건을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>진주식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/jinju2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/jinju2.html</guid>
+<category>진주</category>
+<description><![CDATA[
+<p>진주 지역 음식점의 육수냉장고, 식기세척기 및 업소용 조리장비 매입 상담 안내입니다.</p>
+<p>제품별 기능과 사용 기간 및 관리 상태를 확인하여 매입 가능 품목을 검토합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>사천식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/sacheon2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/sacheon2.html</guid>
+<category>사천</category>
+<description><![CDATA[
+<p>사천 지역 음식점에서 사용하던 주방다이, 싱크대, 업소용 냉장고 및 주방기구 매입 상담 안내입니다.</p>
+<p>주방 전체 구성과 장비 규격을 확인하고 매입 대상 품목을 구분합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>거제식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/geoje2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/geoje2.html</guid>
+<category>거제</category>
+<description><![CDATA[
+<p>거제 지역 음식점 영업 종료에 따른 대형 업소용 주방기기와 냉장설비 매입 안내입니다.</p>
+<p>장비 크기와 설치 환경 및 매장 반출 동선을 확인하여 방문 가능 일정을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>통영식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/tongyeong2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/tongyeong2.html</guid>
+<category>통영</category>
+<description><![CDATA[
+<p>통영 지역 음식점에서 사용하던 업소용 냉동고와 냉장설비, 조리기기 및 주방용품 매입 상담 안내입니다.</p>
+<p>매입 기준에 해당하는 제품의 정상 작동 여부와 재사용 가능성을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>대전식당폐업 중고주방기기 매입 안내</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daejeon2.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daejeon2.html</guid>
+<category>대전</category>
+<description><![CDATA[
+<p>대전 지역 음식점 영업 종료와 매장 이전에 따른 중고주방기기 및 주방설비 일괄정리 상담 안내입니다.</p>
+<p>주방 전체 사진과 개별 제품의 구입년도 및 제조연도를 확인하여 사전 매입 상담을 진행합니다.</p>
+]]></description>
+</item>
+<item>
+<title>부산 식당폐업 전문정보 21</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan21.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan21.html</guid>
+<category>부산</category>
+<description><![CDATA[
+<p>부산 음식점 영업 종료에 따른 중고주방기기 및 업소용 주방설비 매입 전문정보입니다.</p>
+<p>주방장비의 제조연도와 관리 상태를 확인하고 매입 가능 품목을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>부산 식당폐업 전문정보 22</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan22.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan22.html</guid>
+<category>부산</category>
+<description><![CDATA[
+<p>부산 지역 음식점 정리를 준비하면서 업소용 냉장고와 냉동고 및 조리장비의 중고 가치를 확인하는 전문정보입니다.</p>
+<p>제품별 상태와 설치 환경을 고려하여 매입 및 반출 일정을 협의합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>부산 식당폐업 전문정보 23</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan23.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan23.html</guid>
+<category>부산</category>
+<description><![CDATA[
+<p>부산 음식점에서 사용하던 업소용 식기세척기와 테이블냉장고 및 중고주방기구 매입 안내입니다.</p>
+<p>현재 연도 기준 5년 이내 매입 대상 제품의 정상 작동 여부를 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>부산 식당폐업 전문정보 24</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan24.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan24.html</guid>
+<category>부산</category>
+<description><![CDATA[
+<p>부산 지역 음식점 주방장비 매입과 식당철거 및 상가 원상복구 준비에 관한 전문정보입니다.</p>
+<p>중고주방기기 매입과 건물에 고정된 시설의 철거 범위를 구분하여 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>부산 식당폐업 전문정보 25</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan25.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan25.html</guid>
+<category>부산</category>
+<description><![CDATA[
+<p>부산 음식점 주방기기와 주방기구 및 업소용 주방용품 일괄정리 상담 안내입니다.</p>
+<p>마지막 영업일과 상가 인도 예정일을 고려하여 매입 가능 품목과 장비 반출 조건을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>울산중고주방기기 매입 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/ulsan1.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/ulsan1.html</guid>
+<category>울산</category>
+<description><![CDATA[
+<p>울산 음식점에서 사용하던 업소용 냉장고, 식기세척기, 튀김기 및 주방장비 매입 상담 안내입니다.</p>
+<p>5년 이내 주방기기와 주방기구의 구입년도 및 제조연도를 확인하여 사전 견적을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>부산중고주방기기 매입 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan1.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan1.html</guid>
+<category>부산</category>
+<description><![CDATA[
+<p>부산 업소용 냉장설비와 냉동설비, 조리기기 및 중고주방기구 매입 상담 안내입니다.</p>
+<p>제품 규격과 매장 층수, 출입구 및 장비 반출 환경을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>창원중고주방기기 매입 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/changwon1.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/changwon1.html</guid>
+<category>창원</category>
+<description><![CDATA[
+<p>창원 음식점의 업소용 주방기기 교체와 매장 이전 및 주방설비 일괄정리 상담 안내입니다.</p>
+<p>장비별 정상 작동 여부와 사용 기간 및 중고매입 가능 품목을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>김해중고주방기기 매입 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimhae1.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimhae1.html</guid>
+<category>김해</category>
+<description><![CDATA[
+<p>김해 음식점에서 사용하던 반찬바트냉장고, 테이블냉장고, 조리기기 및 주방기구 매입 안내입니다.</p>
+<p>제품 사진과 제조사 및 모델명을 확인하여 무료 사진견적 상담을 진행합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>양산중고주방기기 매입 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/yangsan1.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/yangsan1.html</guid>
+<category>양산</category>
+<description><![CDATA[
+<p>양산 지역 음식점 주방기기와 주방기구 및 업소용 주방용품 매입 상담 안내입니다.</p>
+<p>매장 정리 일정과 장비 구성 및 제품 관리 상태를 고려하여 매입 가능 여부를 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>대구 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daegu5.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daegu5.html</guid>
+<category>대구</category>
+<description><![CDATA[
+<p>대구 음식점 운영을 마무리하거나 주방설비 교체를 준비하는 사장님들을 위한 중고주방기기 매입 안내입니다.</p>
+<p>업소용 냉장고와 조리장비 및 주방기구의 사용 기간과 제품 상태를 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>경산 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongsan8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongsan8.html</guid>
+<category>경산</category>
+<description><![CDATA[
+<p>직원들과 함께 운영해 온 경산의 작은 식당에서 사용하던 주방장비를 정리할 때 필요한 중고매입 전문정보입니다.</p>
+<p>매입 기준에 해당하는 주방기기와 주방기구의 가치를 확인하고 정리 일정을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>울산 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/ulsan8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/ulsan8.html</guid>
+<category>울산</category>
+<description><![CDATA[
+<p>울산 음식점에서 직원들과 함께 사용했던 업소용 중고주방기구와 주방용품 및 홀 비품 정리에 관한 안내입니다.</p>
+<p>주방기기와 주방기구의 5년 이내 매입 기준을 적용하고 홀 비품은 상태와 현장 조건에 따라 별도로 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>부산 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan8.html</guid>
+<category>부산</category>
+<description><![CDATA[
+<p>부산 식당에서 사용하던 업소용 주방기기와 조리설비 및 주방기구 정리를 위한 중고매입 안내입니다.</p>
+<p>매장의 장비 구성과 영업 종료 일정에 맞춰 매입 가능 품목과 반출 조건을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>창원 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/changwon8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/changwon8.html</guid>
+<category>창원</category>
+<description><![CDATA[
+<p>창원 음식점 주방에서 사용하던 냉장 및 냉동설비와 조리기기 정리를 준비하는 사장님들을 위한 안내입니다.</p>
+<p>장비별 제조연도와 관리 상태를 확인하여 중고매입 가능 여부를 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>김해 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimhae8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimhae8.html</guid>
+<category>김해</category>
+<description><![CDATA[
+<p>김해 음식점의 업소용 냉장고와 식기세척기 및 주방설비를 정리할 때 필요한 중고매입 전문정보입니다.</p>
+<p>주방 전체 사진과 개별 장비의 구입년도 및 제조연도를 바탕으로 사전 견적을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>양산 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/yangsan8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/yangsan8.html</guid>
+<category>양산</category>
+<description><![CDATA[
+<p>양산 음식점 운영을 마무리하면서 주방기기와 주방기구 및 업소용 주방용품을 정리하는 과정에 관한 안내입니다.</p>
+<p>매입 기준에 해당하는 장비의 상태와 상가 인도 예정일을 확인하여 정리 일정을 협의합니다.</p>
+]]></description>
+</item>
+<item>
+<title>구미 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gumi8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gumi8.html</guid>
+<category>구미</category>
+<description><![CDATA[
+<p>구미 음식점에서 사용하던 업소용 냉장고와 조리기기 및 주방설비 정리에 관한 전문정보입니다.</p>
+<p>주방장비의 사용 기간과 정상 작동 여부를 확인하여 중고매입 가능 품목을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>김천 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimcheon8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimcheon8.html</guid>
+<category>김천</category>
+<description><![CDATA[
+<p>김천 음식점 운영을 마무리하면서 업소용 냉장설비와 주방기구를 정리할 때 필요한 중고매입 안내입니다.</p>
+<p>구입년도와 제조연도 및 제품 관리 상태를 확인하여 매입 가능 여부를 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>대전 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daejeon8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daejeon8.html</guid>
+<category>대전</category>
+<description><![CDATA[
+<p>대전 음식점의 영업 종료와 매장 이전에 따른 업소용 주방기기 및 주방기구 일괄정리 안내입니다.</p>
+<p>장비별 매입 가능 여부와 매장 소재지 및 반출 환경을 확인하여 정리 일정을 협의합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>현풍 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/hyeonpung8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/hyeonpung8.html</guid>
+<category>현풍</category>
+<description><![CDATA[
+<p>현풍 음식점에서 사용하던 테이블냉장고와 업소용 조리장비 및 스테인리스 주방설비 정리에 관한 안내입니다.</p>
+<p>매입 기준에 해당하는 제품의 규격과 제조연도 및 작동 상태를 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>안동 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/andong8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/andong8.html</guid>
+<category>안동</category>
+<description><![CDATA[
+<p>안동 음식점의 업소용 조리기기와 주방기구 및 주방용품을 정리할 때 필요한 전문정보입니다.</p>
+<p>제품별 사용 기간과 재사용 가능 여부를 확인하고 이동식 주방장비의 매입 조건을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>포항 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/pohang8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/pohang8.html</guid>
+<category>포항</category>
+<description><![CDATA[
+<p>포항 음식점에서 사용하던 업소용 냉장고와 냉동고, 식기세척기 및 주방설비 매입 안내입니다.</p>
+<p>제품의 냉각 성능과 정상 작동 여부 및 관리 상태를 확인하여 사전 견적을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>경주 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongju8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongju8.html</guid>
+<category>경주</category>
+<description><![CDATA[
+<p>경주 음식점 운영을 마무리하거나 매장 이전을 준비하는 사장님들을 위한 중고주방장비 매입 안내입니다.</p>
+<p>조리기기와 작업대, 싱크대 및 주방기구의 상태를 확인하여 매입 가능 품목을 검토합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>진주 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/jinju8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/jinju8.html</guid>
+<category>진주</category>
+<description><![CDATA[
+<p>진주 음식점에서 사용하던 육수냉장고와 업소용 식기세척기 및 조리장비 정리에 관한 전문정보입니다.</p>
+<p>장비별 제조사와 모델명 및 구입년도를 확인하고 희망 정리 일정을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>사천 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/sacheon8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/sacheon8.html</guid>
+<category>사천</category>
+<description><![CDATA[
+<p>사천 음식점의 업소용 냉장고와 주방다이, 싱크대 및 주방기구 정리를 위한 중고매입 안내입니다.</p>
+<p>주방 전체 사진과 개별 장비의 상태를 확인하여 매입 대상 품목과 반출 조건을 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>거제 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/geoje8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/geoje8.html</guid>
+<category>거제</category>
+<description><![CDATA[
+<p>거제 음식점의 대형 업소용 주방기기와 냉장설비 및 조리장비 정리에 관한 전문정보입니다.</p>
+<p>제품의 사용 기간과 장비 규격, 건물 출입 환경 및 방문 가능 일정을 확인합니다.</p>
+]]></description>
+</item>
+
+<item>
+<title>통영 음식점 주방장비 정리 전문정보</title>
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/tongyeong8.html</link>
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/tongyeong8.html</guid>
+<category>통영</category>
+<description><![CDATA[
+<p>통영 음식점에서 사용하던 업소용 냉동고와 냉장고, 조리기기 및 주방용품 정리에 관한 안내입니다.</p>
+<p>5년 이내 매입 기준에 해당하는 주방기기와 주방기구의 상태를 확인하여 중고매입 가능 여부를 상담합니다.</p>
+]]></description>
+</item>
+
+<item>
+
+<title>통합중고주방센터 지역별 전체 전문 홈페이지</title>
+
+<link>https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/region-links.html</link>
+
+<guid isPermaLink="true">https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/region-links.html</guid>
+
+<category>지역별 전문 서비스</category>
+
+<description>대구 경산 현풍 구미 김천 안동 포항 경주 부산 울산 창원 김해 양산 진주 사천 거제 통영 대전 지역별 식당폐업 및 중고주방기기 매입 전문 홈페이지 안내.</description>
+
+<content:encoded><![CDATA[
+
+<h2>통합중고주방센터 지역별 전문 서비스</h2>
+
+<p>음식점이 위치한 지역과 주방장비 구성에 따라 필요한 매입 상담 및 장비 정리 방법은 달라질 수 있습니다.</p>
+
+<h3>대구 경북 지역</h3>
+
+<ul>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daegu2.html">대구식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongsan2.html">경산식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/hyeonpung2.html">현풍식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gumi2.html">구미식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimcheon2.html">김천식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/andong2.html">안동식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/pohang2.html">포항식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gyeongju2.html">경주식당폐업</a></li>
+</ul>
+
+<h3>부산 울산 지역</h3>
+
+<ul>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/busan2.html">부산식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/ulsan2.html">울산식당폐업</a></li>
+</ul>
+
+<h3>경남 지역</h3>
+
+<ul>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/changwon2.html">창원식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/gimhae2.html">김해식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/yangsan2.html">양산식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/jinju2.html">진주식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/sacheon2.html">사천식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/geoje2.html">거제식당폐업</a></li>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/tongyeong2.html">통영식당폐업</a></li>
+</ul>
+
+<h3>대전 충청권 지역</h3>
+
+<ul>
+<li><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/daejeon2.html">대전식당폐업</a></li>
+</ul>
+
+<h2>중고주방기기 및 주방기구 매입 기준</h2>
+
+<p>통합중고주방센터는 현재 연도 기준 5년 이내의 주방기기와 주방기구만 매입 대상으로 합니다.</p>
+
+<p>매입 기준에 가까워진 제품은 제품 상태와 중고 유통 수요에 따라 매입금액에 차이가 발생하거나 매입이 어려울 수 있습니다.</p>
+
+<p>5년을 초과한 주방기기와 주방기구는 매입 대상에서 제외됩니다.</p>
+
+<h2>공식 홈페이지 및 무료견적</h2>
+
+<p><a href="https://tonghapkitchencenter-hue.github.io/">통합중고주방센터 공식 기업 홈페이지</a></p>
+
+<p><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/">통합중고주방센터 전문 서비스 홈페이지</a></p>
+
+<p><a href="https://tonghapkitchencenter-hue.github.io/tonghap-used-kitchen-center/region-links.html">지역별 전체 전문 홈페이지</a></p>
+
+<p><a href="https://tonghap-used-center.github.io/tonghap-center/">중고주방기기 무료견적보기</a></p>
+
+<p>통합중고주방센터</p>
+<p>EVER KOREA</p>
+<p>사업자등록번호 : 403-46-00681</p>
+<p>대표전화 : 010-8877-5951</p>
+<p>카카오톡 ID : pg3040</p>
+<p>이메일 : kimsuyoung0118@naver.com</p>
+
+]]></content:encoded>
+
+</item>
+
+</channel>
 </rss>
+
+
+
+  
+
+  
+
+
+  
+
+
+
+
+
+  
